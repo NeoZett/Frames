@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "Frames"
+name = "frameclock"
 version = "1.0.0"
 description = "A lightweight Python frame counter and limiter library for small projects and simulations."
 readme = "README.md"
@@ -12,7 +12,6 @@ license = {text = "MIT"}
 authors = [
     {name = "Your Name", email = "youremail@example.com"}
 ]
-homepage = "https://github.com/yourusername/Frames"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
@@ -22,5 +21,5 @@ classifiers = [
 keywords = ["frame", "fps", "timer", "game", "simulation", "clock"]
 
 [project.urls]
-"Source" = "https://github.com/yourusername/Frames"
-"Tracker" = "https://github.com/yourusername/Frames/issues"
+"Source" = "https://github.com/NeoZett/Frames"
+"Tracker" = "https://github.com/NeoZett/Frames/issues"

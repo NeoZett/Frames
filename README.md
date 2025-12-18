@@ -11,7 +11,7 @@ It provides:
 ## Installation
 
 ```bash
-pip install Frames
+pip install frameclock
 ```
 
 ## Usage
